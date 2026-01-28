@@ -17,17 +17,19 @@ const Hero = () => {
           </p>
 
           <Button className="mt-8">Start tracking</Button>
+
+          <div className="pt-8 relative flex flex-wrap gap-4 opacity-40 text-xs tracking-tight">
+            <span>No Ads </span>
+            <span>No Data Selling </span>
+          </div>
         </div>
         {/* preview */}
         <div className="flex justify-center">
-          <div
-            className="relative grid max-h-105 scale-[0.95] hover:-translate-y-1
-        hover:rotate-[0.4deg] transition-transform duration-300 ease-out will-change-transform"
-          >
+          <div className="relative grid max-h-105 scale-[0.95] ">
             <div className="absolute -left-14 top-6 opacity-40 blur-[.5px]">
               <PreviewLeakCard />
             </div>
-            <PreviewCard />
+            <PreviewCard  className="hover:rotate-[0.4deg] hover:-translate-y-1  transition-transform duration-300 ease-out will-change-transform"/>
           </div>
         </div>
       </section>

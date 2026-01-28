@@ -12,7 +12,7 @@ const Navbar = () => {
         <a href="/" className="hover:underline">
           About
         </a>
-        <a href="/" className="hover:underline">
+        <a href="#features" className="hover:underline">
           Features
         </a>
         <a href="/" className="hover:underline">
