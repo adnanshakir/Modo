@@ -4,23 +4,26 @@ import Logo from "./Logo";
 
 const Navbar = () => {
   return (
-    <div className="flex items-center justify-between px-12 py-6">
+    <div className="flex items-center justify-between px-4 md:px-12 py-4 md:py-6">
       <div>
-        <Logo/>
+        <Logo />
       </div>
-      <div className="flex gap-6 items-center text-base font-medium">
-        <a href="/" className="hover:underline">
+
+      <div className="md:hidden">
+        <Button size="sm">Sign in</Button>
+      </div>
+
+      <div className="hidden md:flex gap-6 items-center text-base font-medium">
+        <a href="#about" className="hover:underline">
           About
         </a>
         <a href="#features" className="hover:underline">
           Features
         </a>
-        <a href="/" className="hover:underline">
+        <a href="#pricing" className="hover:underline">
           Pricing
         </a>
-        <a href="/">
-          <Button variant="default">Sign in</Button>
-        </a>
+        <Button>Sign in</Button>
       </div>
     </div>
   );

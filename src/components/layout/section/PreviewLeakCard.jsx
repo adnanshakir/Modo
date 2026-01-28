@@ -2,7 +2,7 @@ import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card"
 
 export default function PreviewLeakCard({ className = ""}) {
   return (
-    <Card className={`w-90 bg-muted/30 h-102 ${className}`}>
+    <Card className={`w-90 bg-gray-200/40 h-102 ${className}`}>
       <CardHeader className="pb-4">
         <CardTitle className="text-sm font-medium text-muted-foreground">
           Spending patterns

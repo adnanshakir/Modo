@@ -6,30 +6,49 @@ import PreviewCard from "./PreviewCard";
 const Hero = () => {
   return (
     <div className="w-full flex mx-auto">
-      <section className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 px-12 py-24">
+      <section
+        className="
+    grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr]
+    gap-12
+    px-6 md:px-12
+    py-16 md:py-24
+  "
+      >
+        {/* text */}
         <div className="animate-fade-in-up">
-          <h1 className="text-6xl font-bold leading-tight">
+          <h1 className="text-4xl md:text-6xl font-bold leading-tight">
             See where your money quietly disappears.
           </h1>
 
-          <p className="mt-4 text-muted-foreground">
-            A personal expense tracker focused <br /> on awareness, not guilt.
+          <p className="mt-4 text-muted-foreground max-w-md">
+            A personal expense tracker focused on awareness, not guilt.
           </p>
 
           <Button className="mt-8">Start tracking</Button>
 
-          <div className="pt-8 relative flex flex-wrap gap-4 opacity-40 text-xs tracking-tight">
-            <span>No Ads </span>
-            <span>No Data Selling </span>
+          <div className="pt-6 flex flex-wrap gap-4 opacity-40 text-xs tracking-tight">
+            <span>No Ads</span>
+            <span>No Data Selling</span>
           </div>
         </div>
+
         {/* preview */}
-        <div className="flex justify-center">
-          <div className="relative grid max-h-105 scale-[0.95] ">
-            <div className="absolute -left-14 top-6 opacity-40 blur-[.5px]">
+        <div className="flex justify-center lg:justify-end">
+          <div className="relative grid max-h-105 scale-[0.95]">
+            {/* back card */}
+            <div className="hidden sm:block absolute -left-10 top-6 opacity-40 blur-[1px]">
               <PreviewLeakCard />
             </div>
-            <PreviewCard  className="hover:rotate-[0.4deg] hover:-translate-y-1  transition-transform duration-300 ease-out will-change-transform"/>
+
+            {/* front card */}
+            <PreviewCard
+              className="
+          hover:rotate-[0.4deg]
+          hover:-translate-y-1
+          transition-transform duration-300 ease-out
+          will-change-transform
+        "
+            />
           </div>
         </div>
       </section>
@@ -38,7 +57,3 @@ const Hero = () => {
 };
 
 export default Hero;
-
-{
-  /*  */
-}
