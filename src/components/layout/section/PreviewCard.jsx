@@ -3,14 +3,7 @@ import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 export default function PreviewCard({className = ""}) {
   return (
     <Card
-      className={`
-        w-90 ${className}
-        transition-transform duration-300 ease-out
-        hover:-translate-y-1
-        hover:rotate-[0.4deg]
-        will-change-transform`}
-
-    >
+      className={`w-90 ${className} will-change-transform`}>
       <CardHeader className="pb-4">
         <CardTitle className="text-sm font-medium text-muted-foreground">
           This month

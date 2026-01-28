@@ -32,20 +32,6 @@
     }
   }
 
-  @keyframes gentle-float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px); /* Reduced from 10px to 3px */
-  }
-}
-
-.animate-gentle-float {
-  animation: gentle-float 5s ease-in-out infinite; /* Slowed down to 5s */
-  will-change: transform; /* Keeps rendering crisp */
-}
-
   .animate-fade-in-up {
     animation: fade-in-up 0.6s ease-out forwards;
     will-change: transform, opacity;

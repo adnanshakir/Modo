@@ -20,9 +20,12 @@ const Hero = () => {
         </div>
         {/* preview */}
         <div className="flex justify-center">
-          <div className="relative grid animate-gentle-float max-h-105 scale-[0.95] ">
-            <div className="absolute  -left-14 h-full border top-6 opacity-30 blur-[.5px]">
-              <PreviewLeakCard  />
+          <div
+            className="relative grid max-h-105 scale-[0.95] hover:-translate-y-1
+        hover:rotate-[0.4deg] transition-transform duration-300 ease-out will-change-transform"
+          >
+            <div className="absolute -left-14 top-6 opacity-40 blur-[.5px]">
+              <PreviewLeakCard />
             </div>
             <PreviewCard />
           </div>
