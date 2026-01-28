@@ -1,9 +1,10 @@
 import { Button } from "@/components/ui/button"
+import Landing from "@/pages/Landing"
 
 function App() {
   return (
-    <div className="p-6">
-      <Button>Test Button</Button>
+    <div className="flex items-center justify-center w-full">
+      <Landing/>
     </div>
   )
 }
