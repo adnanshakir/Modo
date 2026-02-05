@@ -2,6 +2,7 @@ import React from "react";
 import { Button } from "@/components/ui/button";
 import PreviewLeakCard from "./PreviewLeakCard";
 import PreviewCard from "./PreviewCard";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -24,7 +25,9 @@ const Hero = () => {
             A personal expense tracker focused on awareness, not guilt.
           </p>
 
-          <Button className="mt-8">Start tracking</Button>
+          <Button asChild className="mt-8">
+            <Link to="/app">Start tracking</Link>
+          </Button>
 
           <div className="pt-6 flex flex-wrap gap-4 opacity-40 text-xs tracking-tight">
             <span>No Ads</span>
