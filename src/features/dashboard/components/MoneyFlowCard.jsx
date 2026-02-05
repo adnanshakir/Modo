@@ -1,9 +1,23 @@
-import React from 'react'
+import { Card, CardContent } from "@/components/ui/card";
 
-const MoneyFlowCard = () => {
+export default function MoneyFlowCard() {
   return (
-    <div>MoneyFlowCard</div>
-  )
-}
+    <Card >
+      <CardContent className="p-6">
+        <p className="text-sm text-muted-foreground">Money flow</p>
 
-export default MoneyFlowCard
+        <div className="mt-4 flex items-center justify-between">
+          <div>
+            <p className="text-xs text-muted-foreground">Income</p>
+            <p className="text-lg font-medium text-green-600">+ ₹28,000</p>
+          </div>
+
+          <div>
+            <p className="text-xs text-muted-foreground">Spent</p>
+            <p className="text-lg font-medium text-red-500">− ₹10,400</p>
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
